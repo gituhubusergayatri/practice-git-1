@@ -1,0 +1,9 @@
+{
+        "name": "{0}",
+        "location": "{1}",
+        "phone": "{2}",
+        "courses": [
+          "Java",
+          "API Testing"
+        ]
+      }

@@ -1,0 +1,355 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "John",
+      "location": "India",
+      "phone": "9923993944",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Priya",
+      "location": "India",
+      "phone": "9812345678",
+      "courses": [
+        "Python",
+        "Data Science"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Michael",
+      "location": "USA",
+      "phone": "2025550183",
+      "courses": [
+        "JavaScript",
+        "React"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Aisha",
+      "location": "UAE",
+      "phone": "0501234567",
+      "courses": [
+        "HTML",
+        "CSS",
+        "Bootstrap"
+      ]
+    },
+    {
+      "id": "180a",
+      "name": "Gayatri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "b850",
+      "name": "Gayatri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "4b05",
+      "name": "Gayatri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "99af",
+      "name": "Gayatri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "97d5",
+      "name": "Gayatri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "2a85",
+      "name": "Gayatri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "2eeb",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "df24",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "d286",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "3b7a",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "0986",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "1eb0",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "ddbe",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "41f7",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "2b1f",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "6e9e",
+      "name": "Pavitra",
+      "location": "India",
+      "phone": "929828234",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "d6ba",
+      "name": "Pavitra",
+      "location": "India",
+      "phone": "929828234",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "ce58",
+      "name": "Pavitra",
+      "location": "India",
+      "phone": "929828234",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "c0ac",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "e2ea",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "9014",
+      "name": "Savitri",
+      "location": "India",
+      "phone": "8903544030",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "78c7",
+      "name": "Pavitra",
+      "location": "India",
+      "phone": "929828234",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "afe9",
+      "name": "Pavitra",
+      "location": "India",
+      "phone": "929828234",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "8d3a",
+      "name": "Pavitra",
+      "location": "India",
+      "phone": "929828234",
+      "courses": [
+        "Java",
+        "API Testing"
+      ]
+    },
+    {
+      "id": "d8a5",
+      "name": "Vijaya",
+      "location": "India",
+      "phone": "9923993944",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "31e4",
+      "name": "Vijaya",
+      "location": "India",
+      "phone": "9923993944",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "0f3e",
+      "name": "Vijaya",
+      "location": "India",
+      "phone": "9923993944",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "2836",
+      "name": "Vijaya",
+      "location": "India",
+      "phone": "9923993944",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "72e5",
+      "name": "Sasank",
+      "location": "Chennai",
+      "phone": "89328378",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "3ff6",
+      "name": "Venkatraman",
+      "location": "chennai",
+      "phone": "98283773",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    },
+    {
+      "id": "dea3",
+      "name": "Ajay",
+      "location": "Bangalore",
+      "phone": "98777388",
+      "courses": [
+        "Java",
+        "Selenium"
+      ]
+    }
+  ]
+}

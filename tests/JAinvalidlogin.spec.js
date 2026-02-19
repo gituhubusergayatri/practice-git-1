@@ -19,6 +19,6 @@ test('popup', async ({page}) =>{
      // await page.locator('.chakra-link css-8zl087').scrollIntoViewIfNeeded();
         //await page.locator('.chakra-link css-8zl087').click();
           console.log("logout successfull");   
-
+console.log("logout successfull");   
       
     });
